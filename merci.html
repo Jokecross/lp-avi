@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Académie AVI — Merci, on t'appelle dans moins de 10 minutes</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0D0C">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/outfit-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="avi.css">
+<script>document.documentElement.classList.add('js')</script>
+<script>window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="m">
+<div class="page">
+<div class="w">
+
+<div class="nav">
+  <span class="marque-avi"><i></i>Académie AVI</span>
+  <div class="pastille"><i></i>Équipe en ligne</div>
+</div>
+
+<!-- HÉROS -->
+<header class="m-hero">
+  <div class="valide"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+  <span class="pilule ok" id="statut">Inscription confirmée</span>
+  <h1 class="d">Merci, c'est bien reçu. <span class="i" id="m-titre">On t'appelle dans moins de 10&nbsp;minutes.</span></h1>
+
+  <div class="resa" id="resa" hidden>
+    <div class="resa-in">
+      <div class="resa-choix" id="resa-choix">
+        <small class="resa-sur">Dernière étape</small>
+        <h2 class="d">Réserve ton appel de lancement</h2>
+        <p class="resa-sous">Choisis le moment qui t'arrange&nbsp;: un membre de l'équipe t'appelle sur WhatsApp, fait le point avec toi et active ton accès. <span id="resa-duree">30</span> min.</p>
+        <div class="resa-jours" id="resa-jours" role="tablist" aria-label="Jour de l'appel"></div>
+        <div class="resa-heures" id="resa-heures" aria-label="Heure de l'appel"></div>
+        <p class="resa-tz" id="resa-tz"></p>
+        <button type="button" class="btn resa-ok" id="resa-ok" disabled><span>Choisis un créneau</span></button>
+        <p class="resa-msg" id="resa-msg" role="status" aria-live="polite">Chargement des créneaux…</p>
+      </div>
+      <div class="resa-fait" id="resa-fait" hidden>
+        <div class="resa-coche"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B0D0C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+        <small class="resa-sur">Ton appel est réservé</small>
+        <b class="resa-quand" id="resa-quand"></b>
+        <p class="resa-avec" id="resa-avec"></p>
+        <div class="resa-agenda"><a href="#" id="resa-ics" download="appel-academie-avi.ics">Ajouter à mon agenda</a><a href="#" id="resa-google" target="_blank" rel="noopener">Google Agenda</a></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="m-note">Garde ton téléphone à la main&nbsp;: un membre de mon équipe t'appelle dans moins de 10&nbsp;minutes, sur le numéro WhatsApp que tu viens de donner.<strong>Réponds, même si le numéro te semble inconnu. C'est bien nous.</strong></p>
+  <div class="bienvenue rv" id="bienvenue" hidden><video playsinline controls preload="metadata"></video></div>
+</header>
+
+<!-- LA SUITE -->
+<section>
+  <div class="m-tete rv"><span class="pilule">La suite</span><h2 class="d">Tes prochaines <span class="i">étapes.</span></h2></div>
+  <div class="suite">
+    <div class="suite-c rv"><div class="suite-h"><b>01</b><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span></div><h3>On t'appelle</h3><p>Un membre de mon équipe t'appelle sur WhatsApp dans moins de 10&nbsp;minutes. Garde ton téléphone à la main.</p></div>
+    <div class="suite-c rv"><div class="suite-h"><b>02</b><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg></span></div><h3>Active ton accès</h3><p>Pendant l'appel, on fait le point avec toi et on ouvre ton espace membre&nbsp;: modules, parcours et outils.</p></div>
+    <div class="suite-c rv"><div class="suite-h"><b>03</b><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span></div><h3>Crée avec l'IA</h3><p>Tu suis le programme dans ton espace membre, et ton studio de créateur se construit jour après jour.</p></div>
+  </div>
+</section>
+
+<!-- POURQUOI -->
+<section>
+  <div class="piege rv">
+    <div>
+      <div class="sur">Aucun piège</div>
+      <h2 class="d">Pourquoi le programme <span class="i">est offert&nbsp;?</span></h2>
+      <p class="chapo" style="margin-bottom:0">L'Académie AVI est partenaire du logiciel IA qui construit et héberge ton studio de créateur&nbsp;: c'est ce partenariat qui finance ta formation. Le seul coût pour toi, c'est l'abonnement au logiciel. On t'explique tout pendant l'appel.</p>
+    </div>
+    <div class="circuit">
+      <div><b>1</b><span>Tu suis le programme<small>Formation, parcours guidé et appel avec l'équipe</small></span></div>
+      <div><b>2</b><span>Le logiciel IA héberge ton studio<small>C'est le seul abonnement que tu paies</small></span></div>
+      <div><b>3</b><span>Le partenaire rémunère l'Académie AVI<small>La formation ne te coûte rien</small></span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="m-pied"><span class="marque-avi"><i></i>Académie AVI</span><span>© 2026 Académie AVI · <a href="legal.html#mentions" data-lien="mentions">Mentions légales</a> · <a href="legal.html#confidentialite" data-lien="confidentialite">Confidentialité</a></span></footer>
+</div>
+</div>
+<div class="loupe" id="loupe" aria-hidden="true"><img alt=""></div>
+<script src="reglages.js"></script>
+<script src="merci.js"></script>
+</body>
+</html>
