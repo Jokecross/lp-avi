@@ -640,3 +640,9 @@ body.m .btn{padding:0 24px}
   .tarif{padding-inline:14px}
 }
 @media (max-width:380px){ .cta .btn,.finale .btn,.tarif .btn{font-size:13.5px} .tete .btn.petit{font-size:12px;padding:0 10px} .marque-avi{font-size:15px;gap:8px} .w{width:calc(100% - 28px)} }
+
+/* L'emplacement de la vidéo de présentation, vide, en 9:16, tant qu'elle n'est pas fournie. */
+.maquette{max-width:360px}
+.vsl-vide{aspect-ratio:9/16;border-radius:15px;background:#000}
+.vsl-zone .vsl.vertical{max-width:360px}
+@media (max-width:640px){.maquette,.vsl-zone .vsl.vertical{max-width:300px}.vsl-vide{border-radius:12px}}

@@ -28,7 +28,7 @@ var SOURCE = 'avi';
    Nouvelle vidéo = nouveau nom de fichier (cache de 7 jours).
    Exemple : { fichier: 'videos/vsl-avi.mp4', affiche: 'videos/vsl-avi.jpg', verticale: false }
    [À FOURNIR : vidéo de Nathan] */
-var VSL = { fichier: '', affiche: '', verticale: false };
+var VSL = { fichier: '', affiche: '', verticale: true };
 
 /* Témoignages : vide = le bloc n'apparaît pas.
    Un témoignage = { texte, nom, detail, image } ou { video, affiche, nom, detail }.
