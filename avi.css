@@ -471,3 +471,34 @@ body.m section{padding:80px 0}
 .marque-avi i{width:26px;height:26px;border-radius:8px;background:var(--bleu)}
 .envoyer{color:var(--sombre)}
 .valide{color:var(--sombre)}.valide svg{stroke:var(--sombre)}
+
+/* ---------------------------------------------------------------------
+   Le haut de page, construit comme celui de la page Sirius : profil,
+   pastille, grand titre en capitales avec ses mots clés en aplat, la
+   vidéo, puis le bouton. Tout est centré.
+   --------------------------------------------------------------------- */
+@font-face{font-family:'Anton';src:url(fonts/anton-400.woff2) format('woff2');font-weight:400;font-display:swap}
+.hero-s{text-align:center;padding-top:40px}
+.hero-s .profil{display:inline-flex;align-items:center;gap:14px;text-align:left}
+.hero-s .signe{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--bleu);color:var(--sombre);box-shadow:0 0 0 3px var(--fond),0 0 0 4px rgba(116,221,166,.55)}
+.hero-s .profil b{display:block;font:600 17px/1.2 var(--titre);letter-spacing:-.01em;color:var(--encre)}
+.hero-s .profil span span,.hero-s .profil div span{display:block;margin-top:3px;font-size:13.5px;color:var(--doux)}
+.badge-s{display:inline-flex;align-items:center;gap:11px;margin:24px auto 0;padding:5px 16px 5px 5px;border-radius:99px;border:1px solid var(--trait-2);font:600 12px/1 var(--texte-f);letter-spacing:.16em;text-transform:uppercase;color:var(--encre)}
+.badge-s span{padding:7px 11px 6px;border-radius:99px;background:var(--bleu);color:var(--sombre)}
+.hero-s h1{margin:22px 0 0;font:400 clamp(36px,10.2vw,96px)/1.13 'Anton',Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.005em;word-spacing:.1em;color:var(--encre)}
+.hero-s .pa{display:inline-block;white-space:nowrap;line-height:1;background:var(--bleu);color:var(--sombre);padding:.2em .18em .05em;border-radius:.12em;margin:.03em 0}
+.hero.hero-s .vsl-zone,.hero.hero-s .maquette{margin-top:36px}
+.cta-s{margin-top:32px}
+.cta-s .btn{min-height:64px;padding:0 10px 0 30px;gap:16px;font-weight:600;font-size:16.5px}
+.cta-s .fl{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sombre);color:#fff}
+.hero-s .rassure{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px 0 0;font-size:14px;color:var(--texte)}
+.hero-s .rassure i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--bleu);box-shadow:0 0 0 4px rgba(116,221,166,.18)}
+.hero-s .mention{margin-top:10px}
+.hero-s .coches{justify-content:center}
+@media (max-width:640px){
+  .hero-s{padding-top:28px}
+  .hero-s .signe{width:50px;height:50px}
+  .cta-s .btn{width:100%;padding:0 9px 0 18px;gap:8px;font-size:clamp(13px,3.75vw,15.5px);letter-spacing:-.015em;white-space:nowrap;justify-content:space-between}
+  .hero-s .mention{text-align:center}
+  .hero-s .coches{display:inline-grid;text-align:left}
+}

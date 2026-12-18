@@ -13,6 +13,7 @@
 <meta property="og:image" content="img/partage.jpg">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="avi.css">
 <script>document.documentElement.classList.add('js')</script>
 <script>window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -21,18 +22,11 @@
 <body>
 <div class="page">
 
-<!-- EN-TÊTE -->
-<div class="tete"><div class="w nav">
-  <a class="moi" href="#"><span class="signe"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></span><div><b>Académie AVI</b><span>Créations IA · vidéos, images, avatars</span></div></a>
-  <nav class="liens" aria-label="Sections"><a href="#programme">Programme</a><a href="#methode">Méthode</a><a href="#offre">Ce que tu reçois</a><a href="#faq">Questions</a></nav>
-  <a class="pastille" href="#acces" data-ouvrir><i></i>Programme offert</a>
-</div></div>
-
-<!-- HÉROS : le titre, la vidéo, le bouton -->
-<header class="w hero">
-  <div class="puce rv"><i></i>Académie AVI · programme offert</div>
-  <h1 class="d rv">Lance ton studio de création&nbsp;IA <span class="i">en 7&nbsp;jours.</span></h1>
-  <p class="chapo rv">Vidéos, images et avatars IA pour les marques&nbsp;: tu apprends à les créer, puis à trouver tes premiers clients. Même en partant de zéro.</p>
+<!-- HÉROS : le profil, la pastille, le titre, la vidéo, le bouton (construction de la page Sirius) -->
+<header class="w hero hero-s">
+  <div class="profil rv"><span class="signe"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></span><div><b>Académie AVI</b><span>Créations IA · vidéos, images, avatars</span></div></div>
+  <div class="rv"><p class="badge-s"><span>Offert</span>Programme 7 jours</p></div>
+  <h1 class="rv">Lance ton <span class="pa">studio</span><br><span class="pa">de création IA</span><br>en 7&nbsp;jours.</h1>
 
   <p class="etiquette" id="vsl-etiquette" hidden>Regarde la vidéo avant de commencer</p>
   <div class="vsl-zone rv" id="vsl-zone">
@@ -44,10 +38,8 @@
   <!-- L'emplacement de la vidéo de présentation (9:16), vide tant qu'elle n'est pas fournie -->
   <div class="maquette rv" id="maquette" aria-hidden="true"><div class="vsl-vide"></div></div>
 
-  <div class="actions rv">
-    <a class="btn" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <a class="btn clair" href="#programme">Voir le programme</a>
-  </div>
+  <div class="cta-s rv"><a class="btn" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+  <p class="rassure rv"><i></i>Laisse tes infos, on t'appelle dans les 10&nbsp;minutes.</p>
   <p class="mention rv" data-mention>Programme offert · seul l'abonnement au logiciel IA partenaire est payant</p>
 
   <ul class="coches rv">
