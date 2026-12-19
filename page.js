@@ -118,11 +118,26 @@
   /* ---------- Défilé : la piste est doublée pour boucler sans saut ---------- */
   var def = $('#defile'); if (def) def.innerHTML += def.innerHTML;
 
+  /* ---------- Cartes vidéo : elles jouent seules, sans le son, quand elles sont à l'écran ---------- */
+  (function(){
+    var boucles = $$('video[data-boucle]');
+    if (!boucles.length || !('IntersectionObserver' in window)) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches){ boucles.forEach(function(v){ v.controls = true; }); return; }
+    var vue = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        var v = e.target;
+        if (e.isIntersecting){ v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+        else v.pause();
+      });
+    }, { threshold: .45 });
+    boucles.forEach(function(v){ vue.observe(v); });
+  })();
+
   /* ---------- Vidéos : une seule joue à la fois ---------- */
   var BOUTON_LIRE = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>';
   function arreterAutres(cur){
     $$('video').forEach(function(v){
-      if (v === cur) return; v.pause(); v.controls = false;
+      if (v === cur || v.hasAttribute('data-boucle')) return; v.pause(); v.controls = false;
       var c = v.closest('.clip,.vsl'); if (c) c.classList.remove('en-lecture');
     });
   }
