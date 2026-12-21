@@ -456,13 +456,18 @@ body.m section{padding:80px 0}
 /* L'en-tête : pas de photo, le signe de l'académie à la place. */
 .moi .signe{flex:none;width:42px;height:42px;border-radius:12px;background:var(--bleu);display:grid;place-items:center;color:var(--sombre)}
 
-/* Le héros : le titre, la vidéo de présentation (9:16), puis le bouton. */
+/* Le héros : le titre, la vidéo de présentation, puis le bouton.
+   Vidéo 16:9 : pleine largeur du héros ; 9:16 : colonne étroite. */
 .hero .vsl-zone,.hero .maquette{margin:44px auto 0;max-width:340px;padding:0;background:none;box-shadow:none;border-radius:0}
+.hero .vsl-zone{max-width:900px}
 .hero .vsl.vertical{max-width:340px}
 .vsl-vide{aspect-ratio:9/16;border-radius:28px;background:#000;box-shadow:var(--ombre)}
 .hero .vsl-zone~.actions,.hero .maquette~.actions{margin-top:40px}
 @media (max-width:640px){
-  .hero .vsl-zone,.hero .maquette{margin-top:32px;max-width:300px}
+  .hero .vsl-zone,.hero .maquette{margin-top:32px}
+  .hero .maquette,.hero .vsl.vertical{max-width:300px}
+  .hero .vsl{border-radius:18px}
+  .hero .vsl:not(.vertical) .lire{width:60px;height:60px}
   .vsl-vide{border-radius:24px}
 }
 
