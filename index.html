@@ -15,16 +15,18 @@
 <link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="avi.css">
+<link rel="stylesheet" href="refonte.css">
 <script>document.documentElement.classList.add('js')</script>
 <script>window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+<div class="bandeau"><b>Programme offert</b> · seul l'abonnement au logiciel IA partenaire est payant</div>
 <div class="page">
 
-<!-- HÉROS : le profil, la pastille, le titre, la vidéo, le bouton (construction de la page Sirius) -->
+<!-- HÉROS -->
 <header class="w hero hero-s">
-  <div class="profil rv"><span class="signe"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></span><div><b>Académie AVI</b><span>Créations IA · sites, vidéos, avatars</span></div></div>
+  <div class="profil rv"><img src="img/nathan.jpg" width="54" height="54" alt="Nathan"><div><b>Nathan <i class="verif"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i></b><span>Académie AVI · sites et créations IA</span></div></div>
   <div class="rv"><p class="badge-s"><span>Offert</span>Programme 7 jours</p></div>
   <h1 class="rv">Apprends à créer <br class="tel">et vendre <br class="ordi"><span class="pa">un site IA</span> <br class="tel"><span class="pa">à 1&nbsp;500&nbsp;€</span> <br class="ordi">en moins <br class="tel">de 30&nbsp;jours.</h1>
   <p class="sous rv">Aucune expérience en IA requise.</p>
@@ -33,40 +35,86 @@
   <div class="vsl-zone rv" id="vsl-zone">
     <div class="vsl" id="vsl"><div class="vsl-in">
       <video playsinline preload="none"></video>
+      <div class="vsl-etq"><b>Dans cette vidéo</b><span>Ma méthode, montrée gratuitement</span></div>
       <button type="button" class="lire" aria-label="Lire la vidéo de présentation"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
     </div></div>
   </div>
-  <!-- L'emplacement de la vidéo de présentation (9:16), vide tant qu'elle n'est pas fournie -->
   <div class="maquette rv" id="maquette" aria-hidden="true"><div class="vsl-vide"></div></div>
 
-  <div class="cta-s rv"><a class="btn" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+  <div class="cta-s rv"><a class="btn bf" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
   <p class="rassure rv"><i></i>Laisse tes infos, on t'appelle dans les 10&nbsp;minutes.</p>
-  <p class="mention rv" data-mention>Programme offert · seul l'abonnement au logiciel IA partenaire est payant</p>
 
-  <ul class="coches rv">
-    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Sans caméra ni matériel</li>
-    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Sans montrer ton visage</li>
-    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Prompts prêts à copier-coller</li>
-  </ul>
+  <div class="chiffres rv">
+    <div><b>7 <em>jours</em></b><span>pour monter ton studio</span></div>
+    <div><b>1&nbsp;500&nbsp;€</b><span>le site IA que tu apprends à vendre</span></div>
+    <div><b>0&nbsp;€</b><span>le prix de la formation</span></div>
+  </div>
 </header>
+
+<!-- LE CONSTAT -->
+<section id="constat">
+<div class="w">
+  <div class="constat rv">
+    <div class="constat-m"><video data-boucle muted loop playsinline preload="none" poster="videos/site-cacao.jpg" src="videos/site-cacao.mp4"></video><span class="tag">Site créé avec l'IA</span></div>
+    <div class="constat-t">
+      <p class="lab">Le constat</p>
+      <h2 class="t">Les entreprises ont besoin de sites. <span class="pa">L'IA a tout changé.</span></h2>
+      <ol class="raisons">
+        <li><span>01</span><div><b>Les entreprises ont besoin de sites internet</b>Un marché immense, dans tous les secteurs.</div></li>
+        <li><span>02</span><div><b>L'IA révolutionne la création de sites</b>Des sites plus modernes, créés beaucoup plus vite.</div></li>
+      </ol>
+      <p class="constat-fin">Toi, tu apprends à créer ces sites avec l'IA, puis à les vendre. Sans savoir coder.</p>
+      <div class="signe-n"><img src="img/nathan.jpg" width="40" height="40" alt="" loading="lazy"><div><b>Nathan</b><span>Académie AVI</span></div></div>
+    </div>
+  </div>
+</div>
+</section>
 
 <!-- DÉFILÉ -->
 <div class="defile" aria-hidden="true"><div class="defile-piste" id="defile">
-  <span>Sites 3D</span><span>Avatar IA</span><span>Clone vidéo</span><span>Contenu court</span><span>Pubs pour les marques</span><span>Photos produit</span><span>Courts-métrages</span><span>Sans montrer ton visage</span>
+  <span>Sites 3D</span><span>Sans savoir coder</span><span>Vidéos IA</span><span>Avatar IA</span><span>Sans montrer ton visage</span><span>Contenus pour les marques</span><span>Sans caméra ni matériel</span><span>Prompts prêts à coller</span>
 </div></div>
 
-<!-- SITES 3D : trois exemples en vidéo -->
+<!-- LA VITRINE -->
 <section id="sites">
 <div class="w">
   <div class="centre">
-    <div class="sur rv">Sites 3D</div>
-    <h2 class="d rv">Apprends à créer et vendre <span class="i">des sites 3D.</span></h2>
-    <p class="chapo rv">Trois exemples du genre de sites que tu apprends à construire avec l'IA, puis à vendre aux marques.</p>
+    <p class="lab rv">Ce que tu vas créer</p>
+    <h2 class="t rv">Des sites <span class="pa">comme ceux-là.</span></h2>
+    <p class="chapo rv">Trois exemples du genre de sites animés, en 3D, que tu apprends à construire avec l'IA.</p>
   </div>
-  <div class="vgrille trois">
-    <figure class="vcarte rv"><video data-boucle muted loop playsinline preload="none" poster="videos/site-cacao.jpg" src="videos/site-cacao.mp4"></video><span class="tag">Site 3D</span><figcaption><b>Pâtisserie</b><span>Un site animé autour du produit.</span></figcaption></figure>
-    <figure class="vcarte rv"><video data-boucle muted loop playsinline preload="none" poster="videos/site-matcha.jpg" src="videos/site-matcha.mp4"></video><span class="tag">Site 3D</span><figcaption><b>Boisson</b><span>Chaque page raconte la marque.</span></figcaption></figure>
-    <figure class="vcarte rv"><video data-boucle muted loop playsinline preload="none" poster="videos/site-cafe.jpg" src="videos/site-cafe.mp4"></video><span class="tag">Site 3D</span><figcaption><b>Café de spécialité</b><span>Le produit en mouvement, dès l'ouverture.</span></figcaption></figure>
+  <div class="eventail">
+    <div class="rv"><figure class="vcarte"><video data-boucle muted loop playsinline preload="none" poster="videos/site-matcha.jpg" src="videos/site-matcha.mp4"></video><figcaption><b>Boisson</b><span>Chaque page raconte la marque.</span></figcaption></figure></div>
+    <div class="rv"><figure class="vcarte"><video data-boucle muted loop playsinline preload="none" poster="videos/site-cacao.jpg" src="videos/site-cacao.mp4"></video><figcaption><b>Pâtisserie</b><span>Un site animé autour du produit.</span></figcaption></figure></div>
+    <div class="rv"><figure class="vcarte"><video data-boucle muted loop playsinline preload="none" poster="videos/site-cafe.jpg" src="videos/site-cafe.mp4"></video><figcaption><b>Café de spécialité</b><span>Le produit en mouvement, dès l'ouverture.</span></figcaption></figure></div>
+  </div>
+</div>
+</section>
+
+<!-- LE DEVIS -->
+<section id="devis">
+<div class="w devis">
+  <div>
+    <p class="lab rv">Ce que tu vends</p>
+    <h2 class="t rv">Un site. Un devis. <span class="pa">Un client.</span></h2>
+    <p class="chapo rv">Créer un beau site ne suffit pas. Le programme t'emmène jusqu'au moment où tu l'envoies à une entreprise, avec ton prix.</p>
+    <ul class="chemin">
+      <li class="rv"><span>Jours 1 à 3</span><b>Tu construis ton propre site de studio</b></li>
+      <li class="rv"><span>Jour 6</span><b>Tu trouves les entreprises à contacter</b></li>
+      <li class="rv"><span>Jour 7</span><b>Tu envoies ton premier devis</b></li>
+    </ul>
+    <div class="rv"><a class="btn bf" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+  </div>
+  <div class="rv">
+    <div class="papier" aria-label="Exemple de devis">
+      <div class="papier-h"><div><b>DEVIS</b><span>N° 001</span></div><i>Exemple</i></div>
+      <div class="papier-qui"><div><small>De</small>Ton studio</div><div><small>Pour</small>Ton premier client</div></div>
+      <div class="papier-l"><span>Site IA animé, sur mesure</span><b>1&nbsp;500&nbsp;€</b></div>
+      <div class="papier-l"><span>Mise en ligne</span><b>Incluse</b></div>
+      <div class="papier-t"><span>Total</span><b>1&nbsp;500&nbsp;€</b></div>
+      <div class="papier-p"><span></span><em>Envoyé au jour 7</em></div>
+    </div>
+    <p class="note-d">Exemple de devis. Le prix que tu factures dépend de toi et de ton client&nbsp;: aucun revenu n'est garanti.</p>
   </div>
 </div>
 </section>
@@ -75,63 +123,47 @@
 <section id="programme">
 <div class="w">
   <div class="centre">
-    <div class="sur rv">Le programme</div>
-    <h2 class="d rv">Ce que tu vas apprendre <span class="i">à créer.</span></h2>
-    <p class="chapo rv">Tout est montré à l'écran, dans l'ordre, étape par étape.</p>
+    <p class="lab rv">Le programme</p>
+    <h2 class="t rv">Ce que tu vas <span class="pa">apprendre.</span></h2>
+    <p class="chapo rv">Le site internet d'abord. Le reste vient en bonus, selon ta formule.</p>
   </div>
-  <div class="vgrille quatre">
-    <figure class="vcarte rv"><video data-boucle muted loop playsinline preload="none" poster="videos/site-cacao.jpg" src="videos/site-cacao.mp4"></video><span class="tag">Sites</span><figcaption><small>( 01 )</small><b>Des sites IA</b><span>Des sites animés, en 3D, que tu construis avec l'IA et que tu vends aux marques.</span></figcaption></figure>
-    <figure class="vcarte rv"><video data-boucle muted loop playsinline preload="none" poster="videos/video.jpg" src="videos/video.mp4"></video><span class="tag">Vidéos</span><figcaption><small>( 02 )</small><b>Des vidéos IA</b><span>Tu pars d'une image et tu la mets en mouvement&nbsp;: contenus courts, pubs, plans de cinéma.</span></figcaption></figure>
-    <figure class="vcarte rv"><video data-boucle muted loop playsinline preload="none" poster="videos/avatar.jpg" src="videos/avatar.mp4"></video><span class="tag">Avatar</span><figcaption><small>( 03 )</small><b>Ton avatar IA</b><span>Un personnage qui n'existe pas, avec son visage, son style et sa voix.</span></figcaption></figure>
-    <figure class="vcarte rv"><video data-boucle muted loop playsinline preload="none" poster="videos/marque.jpg" src="videos/marque.mp4"></video><span class="tag">Marques</span><figcaption><small>( 04 )</small><b>Des contenus pour les marques</b><span>Vidéos UGC, pubs, photos produit&nbsp;: les formats que les marques commandent.</span></figcaption></figure>
+  <div class="appr">
+    <div class="rv phare"><figure class="vcarte"><video data-boucle muted loop playsinline preload="none" poster="videos/site-matcha.jpg" src="videos/site-matcha.mp4"></video><span class="tag">L'offre principale</span><figcaption><small>( 01 )</small><b>Créer et vendre des sites IA</b><span>Des sites animés, en 3D, que tu construis avec l'IA et que tu vends aux entreprises.</span></figcaption></figure></div>
+    <div class="rv"><figure class="vcarte"><video data-boucle muted loop playsinline preload="none" poster="videos/video.jpg" src="videos/video.mp4"></video><span class="tag gris">Bonus</span><figcaption><small>( 02 )</small><b>Des vidéos IA</b><span>Tu pars d'une image et tu la mets en mouvement.</span></figcaption></figure></div>
+    <div class="rv"><figure class="vcarte"><video data-boucle muted loop playsinline preload="none" poster="videos/avatar.jpg" src="videos/avatar.mp4"></video><span class="tag gris">Bonus</span><figcaption><small>( 03 )</small><b>Ton influenceur IA</b><span>Un personnage qui n'existe pas, avec son visage et son style.</span></figcaption></figure></div>
+    <div class="rv"><figure class="vcarte"><video data-boucle muted loop playsinline preload="none" poster="videos/marque.jpg" src="videos/marque.mp4"></video><span class="tag gris">Bonus</span><figcaption><small>( 04 )</small><b>Des contenus pour les marques</b><span>Les formats que les marques commandent.</span></figcaption></figure></div>
   </div>
-  <div class="cartes deux">
-    <article class="carte rv"><span class="num">05</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
-      <h3 class="d">Tes premiers clients</h3><p>Quelles marques contacter, quoi leur envoyer et combien facturer. Avec les messages et les devis déjà prêts.</p></article>
-    <article class="carte bonus rv"><span class="num">BONUS</span><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div>
-      <h3 class="d">Toujours à jour</h3><p>Dès qu'un outil change ou qu'un meilleur arrive, le contenu est mis à jour.</p></article>
-  </div>
-  <div class="centre rv" style="margin-top:48px"><a class="btn" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div>
 </section>
 
-<!-- MÉTHODE -->
+<!-- LES 7 JOURS -->
 <section id="methode">
 <div class="w">
-  <div class="sur rv">La méthode</div>
-  <h2 class="d rv">7 jours. <span class="i">Un studio prêt à vendre.</span></h2>
-  <p class="chapo rv">Chaque jour, tu copies un prompt déjà rempli avec tes infos et tu le colles dans le logiciel IA partenaire. Il construit, tu vérifies.</p>
-  <div class="apps">
-    <div class="app rv"><span class="num">Jours 1 à 3</span><h3 class="d">Ton site et ton portfolio</h3>
-      <div class="ecran"><div class="ecran-h"><span>Ton site</span><span>•••</span></div>
-        <ul><li><div>Ton logo et ton site<small>À ton nom, à tes couleurs</small></div><span class="coche"></span></li><li><div>Ta vidéo d'ouverture<small>Plein écran, comme un vrai studio</small></div><span class="coche"></span></li><li><div>Ton portfolio<small>Tes 6 premières créations</small></div><span class="coche"></span></li></ul>
-        <div class="pret">Site prêt</div></div></div>
-    <div class="app rv"><span class="num">Jours 4 et 5</span><h3 class="d">Ton offre et ton espace privé</h3>
-      <div class="ecran"><div class="ecran-h"><span>Mon studio</span><span>•••</span></div>
-        <ul><li><div>Tes services et tes prix<small>Une offre claire pour les marques</small></div><span class="coche"></span></li><li><div>Ton formulaire de contact<small>Chaque demande est enregistrée</small></div><span class="coche"></span></li><li><div>Ton suivi des marques<small>Qui contacter, qui relancer</small></div><span class="coche"></span></li></ul>
-        <div class="pret">Offre prête</div></div></div>
-    <div class="app rv"><span class="num">Jours 6 et 7</span><h3 class="d">Tes premiers clients</h3>
-      <div class="ecran"><div class="ecran-h"><span>Prospection</span><span>•••</span></div>
-        <ul><li><div>Tes prospects<small>Des entreprises à contacter</small></div><span class="coche"></span></li><li><div>Tes messages<small>L'approche et les relances</small></div><span class="coche"></span></li><li><div>Tes devis<small>Envoyés en ligne</small></div><span class="coche"></span></li></ul>
-        <div class="pret">Premiers messages envoyés</div></div></div>
+  <div class="centre">
+    <p class="lab rv">La méthode</p>
+    <h2 class="t rv">Sept jours. Un studio <span class="pa">prêt à vendre.</span></h2>
+    <p class="chapo rv">Chaque jour, tu copies un prompt déjà rempli avec tes infos et tu le colles dans le logiciel IA partenaire. Il construit, tu vérifies.</p>
   </div>
+  <ol class="rail"><li class="rv"><span class="jn">0</span><div><small>Jour 0</small><b>Ton studio est lancé</b><span>Pendant ton appel, avec l'équipe</span></div></li><li class="rv"><span class="jn">1</span><div><small>Jour 1</small><b>Ton logo et les bases de ton site</b><span>À ton nom, à tes couleurs</span></div></li><li class="rv"><span class="jn">2</span><div><small>Jour 2</small><b>L'ouverture cinématique</b><span>La première image que voit ton client</span></div></li><li class="rv"><span class="jn">3</span><div><small>Jour 3</small><b>Ton portfolio et les effets «&nbsp;waouh&nbsp;»</b><span>Ce que tu montres pour vendre</span></div></li><li class="rv"><span class="jn">4</span><div><small>Jour 4</small><b>Ton offre, ton formulaire et Google</b><span>Une offre claire, des demandes qui arrivent</span></div></li><li class="rv"><span class="jn">5</span><div><small>Jour 5</small><b>Ton espace privé</b><span>Ton suivi des clients et ton audit de marque</span></div></li><li class="rv"><span class="jn">6</span><div><small>Jour 6</small><b>Trouver et contacter tes clients</b><span>Les entreprises à qui écrire, et quoi leur dire</span></div></li><li class="rv"><span class="jn">7</span><div><small>Jour 7</small><b>Tes devis et ton agent IA</b><span>Tu envoies ton premier devis</span></div></li></ol>
+  <div class="centre rv" style="margin-top:52px"><a class="btn bf" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
 </div>
 </section>
 
 <!-- POUR QUI -->
-<section>
-<div class="w deux">
-  <div>
-    <div class="sur rv">Pour qui&nbsp;?</div>
-    <h2 class="d rv">Ce programme est <span class="i">pour toi si…</span></h2>
-    <p class="chapo rv">Pas besoin d'expérience ni d'audience. Juste l'envie de t'y mettre sérieusement.</p>
+<section id="pour-qui">
+<div class="w">
+  <div class="centre">
+    <p class="lab rv">Pour qui&nbsp;?</p>
+    <h2 class="t rv">Ce programme est <span class="pa">pour toi si…</span></h2>
   </div>
-  <div class="profils">
-    <div class="rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>Tu veux une compétence demandée, que tu peux exercer de chez toi</div>
-    <div class="rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9v6l5-3z"/></svg>Tu génères déjà des images ou des vidéos IA, mais personne ne te paie pour ça</div>
-    <div class="rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Tu veux créer un revenu sans te filmer, sans matériel et sans montrer ton visage sur les réseaux sociaux</div>
-    <div class="rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>Tu veux travailler pour des marques, mais tu ne sais pas par où commencer</div>
-    <div class="non rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Par contre, passe ton chemin si tu cherches de l'argent facile sans rien faire.</div>
+  <div class="pourqui">
+    <ul class="oui rv">
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Tu veux une compétence demandée, que tu peux exercer de chez toi</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Tu veux créer un revenu sans te filmer, sans matériel et sans montrer ton visage sur les réseaux sociaux</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Tu génères déjà des images ou des vidéos IA, mais personne ne te paie pour ça</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Tu veux travailler pour des entreprises, mais tu ne sais pas par où commencer</span></li>
+    </ul>
+    <div class="non rv"><small>Pas pour toi si</small><p>Tu cherches de l'argent facile sans rien faire. Le programme te donne la méthode, c'est toi qui fais le travail.</p></div>
   </div>
 </div>
 </section>
@@ -139,99 +171,73 @@
 <!-- TÉMOIGNAGES : le bloc n'apparaît que si TEMOIGNAGES (reglages.js) est rempli -->
 <section id="resultats" hidden>
 <div class="w">
-  <div class="centre"><div class="sur rv">Résultats</div>
-  <h2 class="d rv">Ils créent avec <span class="i">l'Académie AVI.</span></h2></div>
+  <div class="centre"><p class="lab rv">Résultats</p>
+  <h2 class="t rv">Ils créent avec <span class="pa">l'Académie AVI.</span></h2></div>
   <div class="temoins" id="temoins"></div>
   <p class="note centre rv">Les résultats dépendent du travail fourni et ne sont pas garantis.</p>
 </div>
 </section>
 
-<!-- AUCUN PIÈGE -->
-<section>
-<div class="w">
-  <div class="piege rv">
-    <div>
-      <div class="sur">Aucun piège</div>
-      <h2 class="d">Pourquoi le programme <span class="i">est offert&nbsp;?</span></h2>
-      <p class="citation">«&nbsp;Une formation complète, un parcours de 7 jours et une équipe… sans payer la formation&nbsp;?&nbsp;»</p>
-      <p class="chapo">Oui. Ton studio a besoin d'un logiciel IA pour être construit et hébergé, et l'Académie AVI est partenaire de ce logiciel&nbsp;: c'est ce partenariat qui finance ta formation. Le seul coût pour toi, c'est l'abonnement au logiciel, à peu près le prix d'un resto.</p>
-      <a class="btn" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-    <div class="circuit">
-      <div><b>1</b><span>Tu suis le programme et tu lances ton studio<small>Formation, parcours de 7 jours et appel avec l'équipe</small></span></div>
-      <div><b>2</b><span>Le logiciel IA construit et héberge ton studio<small>C'est le seul abonnement que tu paies</small></span></div>
-      <div><b>3</b><span>L'Académie AVI est rémunérée par le partenaire<small>Voilà pourquoi la formation ne te coûte rien</small></span></div>
-    </div>
-  </div>
-</div>
-</section>
-
-<!-- OFFRE -->
+<!-- CE QUE TU REÇOIS -->
 <section id="offre">
 <div class="w">
-  <div class="sur rv">Tout ce que tu reçois</div>
-  <h2 class="d rv">Tout pour te lancer, <span class="i">au même endroit.</span></h2>
-  <div class="offre rv">
-    <div class="offre-g">
-      <ul class="inclus">
-        <li><div>La formation en vidéo<small>Images, vidéos, avatars&nbsp;: chaque étape montrée à l'écran</small></div><em class="badge">Inclus</em></li>
-        <li><div>Ton parcours guidé de 7 jours<small>Une étape par jour, avec les prompts à copier-coller</small></div><em class="badge">Inclus</em></li>
-        <li><div>Ton studio construit avec l'IA<small>Ton site, ton portfolio, ton suivi des marques et tes devis</small></div><em class="badge">Inclus</em></li>
-        <li><div>Ton espace membre<small>Tes modules, tes prompts et ta progression, sur ordinateur et téléphone</small></div><em class="badge">Inclus</em></li>
-        <li><div>Ton appel avec l'équipe<small>Pour démarrer du bon pied et activer ton accès</small></div><em class="badge">Inclus</em></li>
-      </ul>
+  <div class="coffre rv">
+    <p class="lab">Ce que tu reçois</p>
+    <h2 class="t">Tout pour te lancer, <span class="pa">au même endroit.</span></h2>
+    <ul class="inclus2">
+      <li><span>01</span><div><b>Ton parcours guidé de 7 jours</b>Une étape par jour, avec les prompts déjà remplis à copier-coller</div><em>Inclus</em></li>
+      <li><span>02</span><div><b>Les vidéos «&nbsp;Créer et vendre des sites IA&nbsp;»</b>Ouvertes dès ton arrivée</div><em>Inclus</em></li>
+      <li><span>03</span><div><b>Ton studio construit avec l'IA</b>Ton site, ton portfolio, ton suivi des clients et tes devis</div><em>Inclus</em></li>
+      <li><span>04</span><div><b>Ton espace membre</b>Tes vidéos, tes prompts et ta progression, sur ordinateur et téléphone</div><em>Inclus</em></li>
+      <li><span>05</span><div><b>Ton appel avec l'équipe</b>Pour démarrer avec toi et activer ton accès</div><em>Inclus</em></li>
+    </ul>
+    <div class="leprix">
+      <div><small>Le prix du programme</small><s data-prix-barre></s><b data-prix>0 €</b></div>
+      <p><strong>Pourquoi c'est offert&nbsp;?</strong> Ton studio a besoin d'un logiciel IA pour être construit et hébergé, et l'Académie AVI est partenaire de ce logiciel. C'est ce partenariat qui finance ta formation. Ton seul coût, c'est l'abonnement au logiciel.</p>
     </div>
-    <div class="offre-d">
-      <div class="prix"><small>Prix du programme</small><s data-prix-barre></s><b data-prix>0 €</b><p data-prix-detail>Formation offerte. Seul l'abonnement au logiciel IA partenaire est payant.</p></div>
-      <a class="btn" href="#acces" data-ouvrir><span data-bouton-court>J'accède au programme</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <p class="mention">Aucune expérience ni audience requise</p>
-    </div>
+    <a class="btn bf" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <p class="rassure"><i></i>On t'appelle dans les 10&nbsp;minutes.</p>
   </div>
 </div>
 </section>
 
 <!-- COMMENT ÇA MARCHE -->
-<section>
+<section id="etapes">
 <div class="w">
-  <div class="centre"><div class="sur rv">Comment ça marche</div>
-  <h2 class="d rv">Ton lancement <span class="i">en 3 étapes.</span></h2></div>
-  <div class="etapes">
-    <div class="etape rv"><span class="num">01</span><h3>Demande ton accès</h3><p>Tu laisses ton prénom, ton e-mail et ton numéro WhatsApp. Ça prend moins d'une minute.</p></div>
-    <div class="etape rv"><span class="num">02</span><h3>On t'appelle</h3><p>Dans les 10&nbsp;minutes, un membre de l'équipe t'appelle et active ton accès avec toi.</p></div>
-    <div class="etape rv"><span class="num">03</span><h3>Lance ton studio</h3><p>Tu suis le parcours dans ton espace membre&nbsp;: tu copies le prompt du jour, l'IA construit, tu vérifies.</p></div>
-  </div>
+  <div class="centre"><p class="lab rv">Comment ça marche</p>
+  <h2 class="t rv">Ton lancement <span class="pa">en 3 étapes.</span></h2></div>
+  <ol class="trois-e">
+    <li class="rv"><span>01</span><b>Demande ton accès</b><p>Tu laisses ton prénom, ton e-mail et ton numéro WhatsApp. Ça prend moins d'une minute.</p></li>
+    <li class="rv"><span>02</span><b>On t'appelle</b><p>Dans les 10&nbsp;minutes, un membre de l'équipe t'appelle et active ton accès avec toi.</p></li>
+    <li class="rv"><span>03</span><b>Lance ton studio</b><p>Pendant l'appel, ton premier site s'affiche. Ensuite, un nouveau jour s'ouvre toutes les 24&nbsp;heures.</p></li>
+  </ol>
 </div>
 </section>
 
 <!-- FAQ -->
 <section id="faq">
-<div class="w deux">
-  <div class="gauche">
-    <div class="sur rv">Questions</div>
-    <h2 class="d rv">Tes questions, <span class="i">nos réponses.</span></h2>
-    <p class="chapo rv">Tout ce qu'on nous demande avant de commencer. Le reste, on en parle pendant ton appel.</p>
-    <div class="actions rv" style="justify-content:flex-start"><a class="btn" href="#acces" data-ouvrir><span data-bouton-court>J'accède au programme</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  </div>
-  <div class="faq">
-    <details class="rv"><summary>C'est vraiment gratuit&nbsp;?</summary><p>La formation, oui. Pour construire et héberger ton studio, tu prends un abonnement au logiciel IA partenaire&nbsp;: c'est le seul coût, à peu près le prix d'un resto. On t'explique tout pendant ton appel.</p></details>
+<div class="w etroit">
+  <div class="centre"><p class="lab rv">Questions</p>
+  <h2 class="t rv">Tes questions, <span class="pa">nos réponses.</span></h2></div>
+  <div class="faq faq2">
+    <details class="rv"><summary>C'est vraiment gratuit&nbsp;?</summary><p>La formation, oui. Pour construire et héberger ton studio, tu prends un abonnement au logiciel IA partenaire&nbsp;: c'est le seul coût. On t'explique tout pendant ton appel.</p></details>
     <details class="rv"><summary>Je n'y connais rien en IA, c'est fait pour moi&nbsp;?</summary><p>Oui. Le programme part de zéro&nbsp;: chaque étape est montrée en vidéo, et les prompts sont à copier-coller.</p></details>
+    <details class="rv"><summary>Il faut savoir coder&nbsp;?</summary><p>Non. C'est l'IA qui construit le site à partir de tes prompts. Toi, tu vérifies le résultat.</p></details>
     <details class="rv"><summary>Il me faut du matériel&nbsp;? Une caméra&nbsp;?</summary><p>Non. Un ordinateur et une connexion internet suffisent.</p></details>
-    <details class="rv"><summary>Je dois montrer mon visage&nbsp;?</summary><p>Non. Tu peux créer un avatar qui n'existe pas et ne jamais apparaître. Et si tu préfères te cloner, c'est toi qui choisis.</p></details>
-    <details class="rv"><summary>Est-ce que je peux vraiment en vivre&nbsp;?</summary><p>Personne ne peut te garantir un revenu. Le programme te donne une compétence demandée et la méthode pour trouver des clients&nbsp;; les résultats dépendent du travail que tu fournis.</p></details>
-    <details class="rv"><summary>Comment se passe l'appel&nbsp;?</summary><p>Juste après ton inscription, un membre de l'équipe t'appelle sur WhatsApp, dans moins de 10&nbsp;minutes. Il fait le point avec toi et active ton accès à l'espace membre.</p></details>
+    <details class="rv"><summary>Est-ce que je vais vraiment vendre un site 1&nbsp;500&nbsp;€&nbsp;?</summary><p>Personne ne peut te garantir un revenu. Le programme te donne la compétence, le site pour la montrer et la méthode pour contacter des entreprises&nbsp;; les résultats dépendent du travail que tu fournis.</p></details>
+    <details class="rv"><summary>Comment se passe l'appel&nbsp;?</summary><p>Juste après ton inscription, un membre de l'équipe t'appelle sur WhatsApp, dans moins de 10&nbsp;minutes. Il active ton accès et lance ton premier site avec toi.</p></details>
   </div>
 </div>
 </section>
 
 <!-- CARTE FINALE -->
-<section>
+<section id="fin">
 <div class="w">
-  <div class="finale rv">
-    <div class="sur">C'est ton moment</div>
-    <h2 class="d">Ton studio de création IA <span class="i">commence maintenant.</span></h2>
-    <p class="chapo">La formation, ton parcours de 7 jours et une équipe pour t'aider à démarrer. Il ne manque plus que toi.</p>
-    <a class="btn" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <p class="mention" data-mention>Programme offert · seul l'abonnement au logiciel IA partenaire est payant</p>
+  <div class="finale2 rv">
+    <h2 class="t">Ton premier site IA commence maintenant.</h2>
+    <p>Ton parcours de 7 jours, les vidéos et une équipe pour démarrer avec toi.</p>
+    <a class="btn noir" href="#acces" data-ouvrir><span data-bouton>J'accède au programme gratuitement</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <small data-mention>Programme offert · seul l'abonnement au logiciel IA partenaire est payant</small>
   </div>
 </div>
 </section>

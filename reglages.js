@@ -26,9 +26,9 @@ var SOURCE = 'avi';
 /* La vidéo de présentation et son image d'attente. Vide = la page affiche
    une image fixe à la place. `verticale: true` pour un 9:16.
    Nouvelle vidéo = nouveau nom de fichier (cache de 7 jours).
-   Exemple : { fichier: 'videos/vsl-avi.mp4', affiche: 'videos/vsl-avi.jpg', verticale: false }
+   Exemple : { fichier: 'videos/vsl-avi-02.mp4', affiche: 'videos/vsl-avi-02.jpg', verticale: false }
    Vidéo de Nathan reçue le 21/12/2026 (16:9, 3 min 45). */
-var VSL = { fichier: 'videos/vsl-avi.mp4', affiche: 'videos/vsl-avi.jpg', verticale: false };
+var VSL = { fichier: 'videos/vsl-avi-02.mp4', affiche: 'videos/vsl-avi-02.jpg', verticale: false };
 
 /* Témoignages : vide = le bloc n'apparaît pas.
    Un témoignage = { texte, nom, detail, image } ou { video, affiche, nom, detail }.
